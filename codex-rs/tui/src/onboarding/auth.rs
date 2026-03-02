@@ -317,7 +317,7 @@ impl AuthModeWidget {
         let content_line: Line = if state.value.is_empty() {
             vec!["Paste or type your API key".dim()].into()
         } else {
-            Line::from(state.value.clone())
+            "*".repeat(state.value.len()).into()
         };
         Paragraph::new(content_line)
             .wrap(Wrap { trim: false })

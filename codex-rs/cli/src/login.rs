@@ -139,13 +139,13 @@ mod tests {
 
     #[test]
     fn formats_long_key() {
-        let key = "sk-proj-1234567890ABCDE";
-        assert_eq!(safe_format_key(key), "sk-proj-***ABCDE");
+        let key = "test-key-1234567890ABCDE";
+        assert_eq!(safe_format_key(key), "test-key***ABCDE");
     }
 
     #[test]
     fn short_key_returns_stars() {
-        let key = "sk-proj-12345";
+        let key = "short_key_abc";
         assert_eq!(safe_format_key(key), "***");
     }
 }
